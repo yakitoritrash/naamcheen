@@ -1,0 +1,31 @@
+{
+  "name": "naamcheen",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yakitoritrash/naamcheen.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/yakitoritrash/naamcheen/issues"
+  },
+  "homepage": "https://github.com/yakitoritrash/naamcheen#readme",
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^8.4.6"
+  },
+  "type": "module"
+}
